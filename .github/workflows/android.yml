@@ -194,7 +194,7 @@ jobs:
         # step holds contents: write, so a tag it trusts blindly is a
         # supply-chain foothold. Bump via Dependabot / by hand, not by
         # re-floating @v2.
-        uses: softprops/action-gh-release@efb35369e0ad2afab669f228072c1b0d510eae64 # v3.0.3
+        uses: softprops/action-gh-release@88b783939ccdbabad21b9a37510aed7fad5f2e60 # v3.0.5
         with:
           files: apk/*.apk
           name: ${{ steps.relname.outputs.name }}
